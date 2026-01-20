@@ -1,0 +1,15 @@
+# 忽略编译产生的临时文件
+*.o
+*.obj
+*.elf
+
+# 忽略最终生成的镜像文件 (太大了，不需要存版本控制)
+*.bin
+*.hex
+zImage
+u-boot.imx
+rootfs.tar
+
+# 忽略 Buildroot 的输出目录
+output/
+rootfs/buildroot/output/
